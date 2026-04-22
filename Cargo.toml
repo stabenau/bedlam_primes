@@ -9,5 +9,5 @@ edition = "2018"
 [dependencies]
 bit-array="*"
 typenum="*"
-rand = "0.7"
+rand = "0.8"
 
